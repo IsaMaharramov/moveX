@@ -133,7 +133,10 @@ Free-tier notes: the service sleeps after about 15 minutes without visitors, and
 
 ## Team
 
-Built for a hackathon by the MoveX team.
+Built for a hackathon by the MoveX team:
+
+- [Isa Maharramov](https://github.com/IsaMaharramov)
+- [Nicat](https://github.com/Nitwr01)
 
 ## Testing
 
