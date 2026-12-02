@@ -11,7 +11,7 @@ export const chatReady = () => Boolean(client)
 
 const stopsById = Object.fromEntries(stops.map((x) => [x.id, x]))
 const PLACE_IDS = places.map((p) => p.id)
-const ROUTE_IDS = ['125', 'H1', '88', '13', '65', '30', '6', '3', '18']
+const ROUTE_IDS = ['125', 'H1', '88', '13', '65', '30', '6', '3', '18']   
 
 const SYSTEM = `You are MoveX Assistant, the friendly passenger helper of Baku's smart bus system built for AYNA.
 The passenger tells you where they want to go. You MUST call the plan_trip tool to get real options based on live crowding (never guess times or bus numbers), then answer.
