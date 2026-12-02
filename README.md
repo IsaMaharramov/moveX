@@ -3,7 +3,7 @@
 > Predict crowding before it happens. Move buses where people will be.
 
 MoveX is a hackathon prototype for **AYNA (Azerbaijan Land Transport Agency)** and the passengers of **Baku**. It turns bus delay into a live crowd signal, forecasts surges from events, weather, the calendar and news, and helps both sides act early:
-
+  
 - **Operators** see crowding on a live map and get AI-drafted dispatch plans they can approve route by route.
 - **Passengers** get calmer-stop suggestions, an AI trip assistant, live timetables and reminders before their daily trips.
 
